@@ -1,11 +1,7 @@
 # 🎓 Little Learners Academy
 
 **A pixel-faithful, fully responsive 6-page kindergarten website, built from a Figma design with React + TypeScript.**
-
-[**Live Demo**](https://ali-ib-eng.github.io/YOUR-REPO/) · [**Figma Design**](#) · [**Author**](#-author)
-
 <!-->
-
 ---
 
 ## ✨ Highlights
