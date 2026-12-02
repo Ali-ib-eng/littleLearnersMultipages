@@ -1,77 +1,92 @@
 # 🎓 Little Learners Academy
 
-**A pixel-faithful, fully responsive 6-page kindergarten website, built from a Figma design with React + TypeScript.**
-<!-->
----
+A pixel-faithful, fully responsive, six-page kindergarten website built from a Figma design using React and TypeScript.
 
 ## ✨ Highlights
 
-- **6 pages, one codebase:** Home, About, Academics, Admissions, Student Life and Contact, routed with React Router.
-- **Pixel-faithful and responsive:** matched to Figma at desktop, laptop and mobile, with breakpoints at 992 / 768 / 576px.
-- **Built from scratch, no UI libraries:**
-  - a reusable **slider** (testimonials, awards, room gallery) with smooth sliding and swipe-free circular navigation
-  - a **filterable gallery** (All / Classrooms / Library / ...) driven by a single `useState`
-  - a **FAQ accordion** animated in pure CSS
-  - a **vertical timeline**, a **swipeable fee table** on mobile and a **controlled contact form**
-- **Data-driven UI:** every section renders typed data (`*Data.ts`), so changing content never means touching JSX.
-- **Strict TypeScript:** typed props, typed form fields and typed icons (`IconType`).
-- **Reusable components:** one `SectionHeader`, `Badge`, `Slider` and `BenefitsSection` power many pages with different data.
+- **Six pages, one codebase:** Home, About, Academics, Admissions, Student Life, and Contact, routed with React Router.
+- **Responsive design:** Built to match the Figma design across desktop, laptop, and mobile screen sizes, with breakpoints at 992px, 768px, and 576px.
+- **Built from scratch, without UI libraries:**
+  - A reusable slider for testimonials, awards, and the room gallery, with smooth transitions and circular navigation.
+  - A filterable gallery (All / Classrooms / Library / ...) managed with a single `useState`.
+  - A FAQ accordion animated with CSS.
+  - A vertical timeline, a fee table that can be swiped on mobile, and a controlled contact form.
+- **Data-driven UI:** Each section renders typed data from `Data.ts` files, so content can be updated without changing JSX.
+- **Strict TypeScript:** Typed props, form fields, and icons using `IconType`.
+- **Reusable components:** `SectionHeader`, `Badge`, `Slider`, and `BenefitsSection` are reused across pages with different data.
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
-| | |
-|---|---|
-| **Framework** | React 19 |
-| **Language** | TypeScript |
-| **Build tool** | Vite |
-| **Routing** | React Router |
-| **Styling** | CSS Modules + CSS variables |
-| **Icons** | react-icons |
-| **Deploy** | GitHub Pages |
+
+
+
+Category: Framework
+Technology: React 19
+
+Category: Language
+Technology: TypeScript
+
+Category: Build tool
+Technology: Vite
+
+Category: Routing
+Technology: React Router
+
+Category: Styling
+Technology: CSS Modules and CSS variables
+
+Category: Icons
+Technology: react-icons
+
+Category: Deployment
+Technology: GitHub Pages
+
 
 ## 🧠 Architecture
 
-```
+text
 src/
 ├── assets/
-│   ├── Components/      # one folder per section: component + CSS Module + data
-│   ├── pages/           # Home, About, Academics, Admissions, StudentLife, Contact
-│   └── interfaces/      # shared TypeScript types
-├── App.tsx              # routes
-└── main.tsx
-```
+│   ├── Components/    # Section components, CSS Modules, and data files
+│   ├── pages/         # Home, About, Academics, Admissions, StudentLife, and Contact
+│   └── interfaces/    # Shared TypeScript types
+├── App.tsx            # Application routes
+└── main.tsx           # Application entry point
 
-- **One component, one responsibility.** Each section owns its component, styles and data file.
-- **Props over duplication.** The same component renders different content, e.g. `<BenefitsSection {...EXTRACURRICULAR_DATA} />`.
-- **Design tokens as CSS variables.** Page gutter, content width and background are defined once in `:root`.
+
+- **Single responsibility:** Each component has a clear responsibility.
+- **Reusable components:** Components receive props to avoid duplication. For example, the same component can render different content with `<BenefitsSection {...EXTRACURRICULAR_DATA} />`.
+- **Design tokens:** CSS variables define shared values such as page gutters, content width, and backgrounds.
 
 ## 🚀 Getting Started
 
-```bash
+bash
 git clone https://github.com/Ali-ib-eng/littleLearnersMultipages.git
 cd littleLearnersMultipages
 npm install
 npm run dev
-```
 
-```bash
-npm run build     # production build
-npm run deploy    # publish to GitHub Pages
-```
+
+To create a production build or deploy to GitHub Pages:
+
+bash
+npm run build
+npm run deploy
+
 
 ## 📚 What I Practiced
 
-- Translating Figma specs (spacing, borders, hard shadows) into precise CSS
-- Designing a reusable, typed component architecture
-- Building interactive UI with only `useState`, `useRef` and `useEffect`
-- Responsive layouts with CSS Grid, Flexbox and media queries
-- Client-side routing and deploying a SPA to GitHub Pages
+- Translating Figma specifications—including spacing, borders, and hard shadows—into precise CSS.
+- Designing a reusable, strongly typed component architecture.
+- Building interactive UI with `useState`, `useRef`, and `useEffect`.
+- Creating responsive layouts with CSS Grid, Flexbox, and media queries.
+- Implementing client-side routing and deploying a single-page application to GitHub Pages.
 
 ## 👤 Author
 
 **Ali Sliman Ibraheem**  
-Final-year Informatics Engineering student (Software Engineering & Information Systems), University of Latakia, looking for a **Junior Software Engineer / Front-End (React.js)** role.
+Final-year Informatics Engineering student specializing in Software Engineering and Information Systems at the University of Latakia. Seeking a Junior Software Engineer or Front-End Developer (React.js) role.
 
 [LinkedIn](https://www.linkedin.com/in/ali-ibraheem-86253b440) · [GitHub](https://github.com/Ali-ib-eng) · [Email](mailto:ali.sliman.ibraheem@gmail.com)
 
-⭐ If you like this project, give it a star!
+⭐️ If you like this project, please give it a star!
