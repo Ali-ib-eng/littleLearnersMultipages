@@ -47,11 +47,11 @@ Technology: GitHub Pages
 text
 src/
 ├── assets/
-│   ├── Components/    # Section components, CSS Modules, and data files
-│   ├── pages/         # Home, About, Academics, Admissions, StudentLife, and Contact
-│   └── interfaces/    # Shared TypeScript types
-├── App.tsx            # Application routes
-└── main.tsx           # Application entry point
+│   ├── Components/      # one folder per section: component + CSS Module + data
+│   ├── pages/           # Home, About, Academics, Admissions, StudentLife, Contact
+│   └── interfaces/      # shared TypeScript types
+├── App.tsx              # routes
+└── main.tsx
 
 
 - **Single responsibility:** Each component has a clear responsibility.
