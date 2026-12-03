@@ -67,5 +67,5 @@ Ali Sliman Ibraheem  
 Final-year Informatics Engineering student (Software Engineering & Information Systems), University of Latakia, looking for a Junior Software Engineer / Front-End (React.js) role.
 
 [LinkedIn](https://www.linkedin.com/in/ali-ibraheem-86253b440) · [GitHub](https://github.com/Ali-ib-eng) · [Email](mailto:ali.sliman.ibraheem@gmail.com)
-
+by ALI
 ⭐️ If you like this project, give it a star!
